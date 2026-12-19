@@ -1,0 +1,49 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Сборка (C)",
+            "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+            "args": [
+                "-g",
+                "-std=c17",
+                "-Wall",
+                "-fdiagnostics-color",
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+            ],
+            "options": { "cwd": "${fileDirname}" },
+            "problemMatcher": ["$gcc"],
+            "group": { "kind": "build", "isDefault": true },
+            "detail": "Компиляция файла .c через gcc"
+        },
+        {
+            "type": "cppbuild",
+            "label": "Сборка (C++)",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-g",
+                "-std=c++17",
+                "-Wall",
+                "-fdiagnostics-color",
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+            ],
+            "options": { "cwd": "${fileDirname}" },
+            "problemMatcher": ["$gcc"],
+            "group": { "kind": "build", "isDefault": false },
+            "detail": "Компиляция файла .cpp через g++"
+        },
+        {
+             "type": "shell",
+             "label": "Запуск в PowerShell",
+             "command": "start powershell -Command \"& '${fileDirname}\\${fileBasenameNoExtension}.exe'; Read-Host 'Нажмите Enter'\"",
+             "options": { "cwd": "${fileDirname}" },
+              "problemMatcher": []
+        }
+
+    ]
+}
