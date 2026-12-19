@@ -15,7 +15,7 @@ int main(void){
 
     cell = celsyus(faringate);
 
-    printf("Температура в цельсиях будет равна: %d градусов.\n", cell);
+    printf("Температура в цельсиях будет равна: %d град.\n", cell);
 
     system("pause");
     return 0;
