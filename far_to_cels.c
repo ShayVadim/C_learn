@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <windows.h>
-#include "far_to_cels.h"
+#include "functions/far_to_cels.h"
 
 
 int main(void){
